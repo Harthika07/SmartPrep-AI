@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartPrep AI</string>
+    <string name="default_web_client_id">000000000000-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.apps.googleusercontent.com</string>
+
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="name">Name</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="fill_all_fields">Please fill all fields</string>
+    <string name="login_failed">Login failed. Check your credentials.</string>
+    <string name="registration_success">Registration successful!</string>
+    <string name="registration_failed">Registration failed</string>
+    <string name="passwords_dont_match">Passwords don\'t match</string>
+    <string name="password_too_short">Password must be at least 6 characters</string>
+    <string name="google_sign_in_failed">Google sign-in failed</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_planner">Planner</string>
+    <string name="nav_placement">Placement</string>
+    <string name="nav_focus">Focus</string>
+    <string name="nav_analytics">Analytics</string>
+
+    <!-- Home -->
+    <string name="greeting_format">Hello, %1$s!</string>
+    <string name="tasks_today">Tasks Today</string>
+    <string name="completed">Completed</string>
+    <string name="study_time">Study Time</string>
+    <string name="streak">Streak</string>
+    <string name="burnout_risk">Burnout Risk</string>
+    <string name="placement_readiness">Placement Readiness</string>
+    <string name="ai_suggestion">AI Suggestion</string>
+    <string name="daily_viva">Daily Viva Question</string>
+    <string name="mood_checkin">Morning Mood Check-in</string>
+    <string name="tap_to_check_in">Tap to check in</string>
+    <string name="mood_saved">Mood saved!</string>
+    <string name="add_subject">Add Subject</string>
+    <string name="study_buddy">Study Buddy Chat</string>
+    <string name="loading">Loading…</string>
+    <string name="ai_suggestion_default">Keep up your study streak! Take regular breaks to stay productive.</string>
+    <string name="viva_default_question">Explain the difference between ArrayList and LinkedList in Java.</string>
+
+    <!-- Planner -->
+    <string name="daily_planner">Daily Planner</string>
+    <string name="generate_plan">Generate AI Plan</string>
+    <string name="adapt_mood">Adapt for Mood</string>
+    <string name="pending">Pending</string>
+    <string name="missed">Missed</string>
+    <string name="generating_plan">Generating study plan…</string>
+    <string name="add_subjects_first">Add subjects first to generate a plan</string>
+    <string name="hours_format">%.1f hrs</string>
+    <string name="complete">Complete</string>
+    <string name="mark_missed">Missed</string>
+
+    <!-- Placement -->
+    <string name="placement_prep">Placement Preparation</string>
+    <string name="java">Java</string>
+    <string name="dbms">DBMS</string>
+    <string name="os">OS</string>
+    <string name="cn">CN</string>
+    <string name="dsa">DSA</string>
+    <string name="aptitude">Aptitude</string>
+    <string name="overall">Overall</string>
+    <string name="percent_format">%1$d%%</string>
+    <string name="interview_countdown">Interview Countdown</string>
+    <string name="days_remaining_format">%1$d days remaining</string>
+    <string name="generate_countdown">Generate Countdown Plan</string>
+    <string name="weakness_detector">AI Weakness Detector</string>
+    <string name="detect_weakness">Detect Weaknesses</string>
+    <string name="analyzing">Analyzing performance…</string>
+
+    <!-- Focus -->
+    <string name="focus_mode">Focus Mode</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="reset">Reset</string>
+    <string name="work_session">Work Session (25 min)</string>
+    <string name="break_session">Break (5 min)</string>
+    <string name="log_distraction">Log Distraction</string>
+    <string name="app_name_hint">App name (e.g. Instagram)</string>
+    <string name="minutes_hint">Minutes spent</string>
+    <string name="distraction_logged">Distraction logged</string>
+    <string name="full_screen_focus">Full Screen Focus</string>
+    <string name="distraction_minutes_format">Today: %1$d min distracted</string>
+
+    <!-- Analytics -->
+    <string name="weekly_study_hours">Weekly Study Hours</string>
+    <string name="subject_completion">Subject Completion</string>
+    <string name="mood_productivity">Mood vs Productivity</string>
+    <string name="study_distraction">Study vs Distraction</string>
+    <string name="no_insight">No insight available yet</string>
+
+    <!-- Subject -->
+    <string name="subject_name">Subject Name</string>
+    <string name="exam_date">Exam Date (yyyy-MM-dd)</string>
+    <string name="total_topics">Total Topics</string>
+    <string name="difficulty">Difficulty</string>
+    <string name="save_subject">Save Subject</string>
+    <string name="subject_saved">Subject saved!</string>
+    <string name="invalid_number">Invalid number</string>
+    <string name="exam_date_format">Exam: %1$s</string>
+    <string name="progress_format">%1$d%% complete</string>
+
+    <!-- Viva -->
+    <string name="show_hint">Hint</string>
+    <string name="mark_practiced">Practiced</string>
+
+    <!-- Chat -->
+    <string name="type_message">Type a message…</string>
+    <string name="send">Send</string>
+
+    <!-- Mood -->
+    <string name="how_are_you">How are you feeling today?</string>
+    <string name="happy">Happy</string>
+    <string name="neutral">Neutral</string>
+    <string name="stressed">Stressed</string>
+    <string name="tired">Tired</string>
+    <string name="logout">Logout</string>
+    <string name="logout_content_description">Logout</string>
+</resources>

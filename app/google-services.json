@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "36878123519",
+    "project_id": "smartprep-ai-6f10a",
+    "storage_bucket": "smartprep-ai-6f10a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:36878123519:android:7deee4849732e44ffb67ca",
+        "android_client_info": {
+          "package_name": "com.smartprep.ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "36878123519-si0i5012fiaol5hoorekhlo7s8hjn0su.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.smartprep.ai",
+            "certificate_hash": "8a1f9284cd00e9dd6259c6af5f8bb72c0cc4457d"
+          }
+        },
+        {
+          "client_id": "36878123519-pbc42ogeorimapmknss5ah5r3fnikf1s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqXN-GneimhEb0C8gXLGFN-mXgpZQt6EI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "36878123519-pbc42ogeorimapmknss5ah5r3fnikf1s.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
